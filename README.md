@@ -9,11 +9,11 @@ I’m a Full-Stack Web & Mobile Developer based in the Philippines, specializing
 - **Languages:** JavaScript (ES6+), TypeScript, HTML5, CSS3, Sass
 - **Frontend:** React.js, Next.js, Redux Toolkit, Material UI, Tailwind CSS
 - **Backend:** Node.js, Express.js, REST API development
-- **Database:** MongoDB (Mongoose), NoSQL
+- **Database:** MongoDB (Mongoose), NoSQL, SQL
 - **Mobile:** React Native, Capacitor
 - **Other Tools:** Git, Axios, React Query, React Redux, Postman
 - **Environment:** VS Code, WSL2, Chrome DevTools
-
+- **AI tools:** Cursor, Windsurf, Claude CLI, Codex Cli
 ---
 
 ### 📂 Featured Projects
@@ -47,7 +47,7 @@ A showcase platform offering website design templates and project demos.
 
 - 📧 **Email:** lampagojick@gmail.com  
 - 🔗 **GitHub:** [@lamji](https://github.com/lamji)  
-- 💼 **LinkedIn:** *Coming Soon*  
+- 💼 **LinkedIn:** https://www.linkedin.com/in/jick-lampago/
 - 🌐 **Facebook (Dev Page):** [facebook.com/lamjicode](https://facebook.com/lamjicode)
 
 ---
